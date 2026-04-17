@@ -1,0 +1,44 @@
+======================================================================
+   DATASET ANALYSIS SUMMARY
+======================================================================
+Dataset Samples         : 3000
+Features Detected       : 14 / 14
+Has Labels              : Yes
+
+-- Model Information --
+Algorithm               : RandomForestClassifier
+Model Location          : C:\Users\kesha\Downloads\ransomware_detector\models\ransomware_model.pkl
+Feature Names           : cpu_percent, mem_percent, disk_read_rate, disk_write_rate, file_created_count, file_modified_count, file_deleted_count, file_renamed_count, total_file_events, process_count, high_cpu_processes, total_open_files, suspicious_processes, write_to_read_ratio
+
+-- Prediction Summary --
+Total Samples           : 3000
+Predicted Normal        : 2000 (66.7%)
+Predicted Ransomware    : 1000 (33.3%)
+Mean Confidence         : 33.33%
+Min Confidence          : 0.00%
+Max Confidence          : 100.00%
+
+-- True Class Distribution --
+Normal Samples          : 2000 (66.7%)
+Ransomware Samples      : 1000 (33.3%)
+
+-- Performance Metrics --
+Accuracy                : 1.0000
+Precision               : 1.0000
+Recall                  : 1.0000
+F1 Score                : 1.0000
+ROC-AUC                 : 1.0000
+
+-- Confusion Matrix --
+True Negatives          : 2000
+False Positives         : 0
+False Negatives         : 0
+True Positives          : 1000
+
+-- Top 5 Feature Importances --
+  1. file_renamed_count             0.1803
+  2. write_to_read_ratio            0.1516
+  3. file_deleted_count             0.1508
+  4. file_modified_count            0.1467
+  5. total_file_events              0.1159
+======================================================================

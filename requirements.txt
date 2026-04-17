@@ -1,0 +1,23 @@
+# Core system monitoring
+psutil==5.9.8
+watchdog==4.0.0
+
+# Machine learning
+scikit-learn==1.4.2
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+
+# Visualisation
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# GUI
+Pillow==10.3.0
+PyQt6==6.7.1
+
+# PDF report generation
+reportlab==4.1.0
+
+# Explainable AI (optional but recommended)
+shap==0.45.0
